@@ -6,7 +6,9 @@
 
 <a href="https://github.com/sinomaru0619/Loyal-Wingman/releases/latest"><img src="images/download_ja.png" alt="無料ダウンロード（Windows）" width="480"></a>
 
-**編隊に、人間はあなたひとり。僚機はAI。指示は、自分の言葉で。**
+https://github.com/user-attachments/assets/4beac5fd-53b5-47ce-a4d9-d660d4ef983d
+
+**編隊に、人間はあなたひとり。僚機はAI。指示はプロンプトで。**
 
 Loyal Wingmanは、無人機に「言葉」で指示を出して戦う、Windows用の近未来空戦シミュレーターです。あなたは次世代戦闘機のパイロット「VIPER」。AIを載せた無人機を率いて、東シナ海の空へ向かいます。考える時間がほしいときは、画面を止めてじっくり作戦を練れます。
 
