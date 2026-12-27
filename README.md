@@ -67,6 +67,12 @@ The game is playable without these. Both are separate, free programs that run on
 - **[Ollama](https://ollama.com/)** helps your drones understand more complex orders. `gemma4:e4b` is the recommended model. Without it, the game still understands basic orders.
 - **[VOICEVOX](https://voicevox.hiroshiba.jp/)** reads the radio messages aloud in Japanese. Without it, messages appear as text only.
 
+## Videos, streams and clips
+
+You are welcome to stream this game and to post let's plays, reviews, screenshots and clips. No permission or notice is needed, and monetized videos and streams are fine too. A link to this page is appreciated but not required.
+
+If the VOICEVOX voices can be heard in your video, please also follow the VOICEVOX terms of use, including crediting the voice.
+
 ## Feedback
 
 Found a bug or have an idea? Please open an **Issue**. English and Japanese are both welcome.
