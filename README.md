@@ -6,6 +6,8 @@ English | [日本語](README.ja.md)
 
 <a href="https://github.com/sinomaru0619/Loyal-Wingman/releases/latest"><img src="images/download_en.png" alt="Download for Windows" width="480"></a>
 
+https://github.com/user-attachments/assets/6f07cd5c-e83a-4f7f-85e0-9b230bc2152d
+
 **You are the only human in the formation. Your wingmen are AI, and you command them in your own words.**
 
 Loyal Wingman is a near-future air combat simulator for Windows. You fly a next-generation fighter under the callsign VIPER and lead a team of AI-piloted drones over the East China Sea. Type your orders in everyday language, and when you need time to think, freeze the moment and plan your next move.
