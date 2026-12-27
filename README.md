@@ -4,6 +4,8 @@ English | [日本語](README.ja.md)
 
 ![Loyal Wingman](images/thumbnail.png)
 
+<a href="https://github.com/sinomaru0619/Loyal-Wingman/releases/latest"><img src="images/download_en.png" alt="Download for Windows" width="480"></a>
+
 **You are the only human in the formation. Your wingmen are AI, and you command them in your own words.**
 
 Loyal Wingman is a near-future air combat simulator for Windows. You fly a next-generation fighter under the callsign VIPER and lead a team of AI-piloted drones over the East China Sea. Type your orders in everyday language, and when you need time to think, freeze the moment and plan your next move.
@@ -38,7 +40,9 @@ Screenshots show the Japanese text setting.
 
 ## Download and play
 
-1. Open **Releases** on the right side of this page and download the latest zip file.
+<a href="https://github.com/sinomaru0619/Loyal-Wingman/releases/latest"><img src="images/download_en.png" alt="Download for Windows" width="480"></a>
+
+1. Open the [latest release](https://github.com/sinomaru0619/Loyal-Wingman/releases/latest) and download the game zip under **Assets**. The "Source code" files there do not contain the game.
 2. Extract the whole zip file to a folder.
 3. Run the `.exe` file inside.
 
