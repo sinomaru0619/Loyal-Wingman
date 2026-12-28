@@ -6,9 +6,9 @@
 
 <a href="https://github.com/sinomaru0619/Loyal-Wingman/releases/latest"><img src="images/download_ja.png" alt="無料ダウンロード（Windows）" width="480"></a>
 
-💬 **感想、要望、不具合の報告は[ディスカッション](https://github.com/sinomaru0619/Loyal-Wingman/discussions)へどうぞ！**
-
 https://github.com/user-attachments/assets/4beac5fd-53b5-47ce-a4d9-d660d4ef983d
+
+💬 **感想、要望、不具合の報告は[ディスカッション](https://github.com/sinomaru0619/Loyal-Wingman/discussions)へどうぞ！**
 
 **編隊に、人間はあなたひとり。僚機はAI。指示はプロンプトで。**
 
