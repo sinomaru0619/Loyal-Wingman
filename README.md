@@ -6,9 +6,9 @@ English | [日本語](README.ja.md)
 
 <a href="https://github.com/sinomaru0619/Loyal-Wingman/releases/latest"><img src="images/download_en.png" alt="Download for Windows" width="480"></a>
 
-💬 **Feedback, requests and bug reports are welcome in [Discussions](https://github.com/sinomaru0619/Loyal-Wingman/discussions)!**
-
 https://github.com/user-attachments/assets/6f07cd5c-e83a-4f7f-85e0-9b230bc2152d
+
+💬 **Feedback, requests and bug reports are welcome in [Discussions](https://github.com/sinomaru0619/Loyal-Wingman/discussions)!**
 
 **You are the only human in the formation. Your wingmen are AI, and you command them with prompts.**
 
